@@ -12,5 +12,25 @@
   </head>
   <body>
     <h1>Projet méga cool</h1>
+    
+    <main id="stage"></main>
+
+    <script src="karaoke.js"></script>
+
+    <script type="module">
+
+      const k = new Karaoke(document.getElementById('stage'), { compressWhitespace: true });
+      await k.load('lyrics.lrc');   // or k.loadText(lrcString)
+      k.play();
+    
+    </script>
+
+
+
+
+
+
+
+
   </body>
 </html>
