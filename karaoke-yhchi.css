@@ -1,5 +1,15 @@
 /* karaoke-yhchi — see karaoke-yhchi.js */
-@import url("https://use.typekit.net/doj4pck.css");
+
+@font-face {
+  font-family: "Cakra";
+  font-weight: 400;
+  font-style: normal;
+  src: url("Cakra-Normal.woff2");
+}
+
+body {
+  font-family: "Cakra";
+}
 
 .karaoke-yhchi {
   background: #fff;
@@ -19,7 +29,7 @@
 .karaoke-yhchi .karaoke-line {
   display: none;
   margin: 0;
-  font-family: "apostil", sans-serif;
+  font-family: "Cakra", sans-serif;
   font-size: 20vh;
   line-height: 1.1;
   text-align: center;
@@ -45,8 +55,8 @@
 /* a word sung in syllables appears */
 
 .karaoke-video-scrub-shuffle > video.video-scrub-shuffle {
-  outline: 2px solid magenta;
+  /* outline: 2px solid magenta; */
   outline-offset: -8px;
   object-fit: cover;
-  width: 200%;
+  width: 100%;
 }

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Matisse musqiue trop cool</title>
+  </head>
+  <body>
+    <h1>Projet méga cool</h1>
+
+    <main id="stage"></main>
+
+    <script src="karaoke.js"></script>
+
+    <script type="module">
+      const k = new Karaoke(document.getElementById("stage"), {
+        compressWhitespace: true,
+        oneLine: false,
+      });
+      await k.load("lyrics.lrc"); // or k.loadText(lrcString)
+      k.play();
+    </script>
+  </body>
+</html>
