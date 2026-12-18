@@ -1,0 +1,52 @@
+/* karaoke-yhchi — see karaoke-yhchi.js */
+@import url("https://use.typekit.net/doj4pck.css");
+
+.karaoke-yhchi {
+  background: #fff;
+  color: #ff0000;
+}
+
+.karaoke-yhchi .karaoke-lines {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 5vw;
+  padding-right: 5vw;
+}
+
+.karaoke-yhchi .karaoke-line {
+  display: none;
+  margin: 0;
+  font-family: "apostil", sans-serif;
+  font-size: 20vh;
+  line-height: 1.1;
+  text-align: center;
+  overflow-wrap: anywhere;
+  color: #ff0000;
+}
+
+.karaoke-yhchi .karaoke-line.karaoke-current {
+  display: block;
+}
+
+/* fit: the JS sets each line's font-size; the text stays on one row */
+.karaoke-yhchi-fit .karaoke-line {
+  /* white-space: nowrap; */
+  font-size: 20vh;
+}
+
+/* one word at a time */
+.karaoke-yhchi:not(.karaoke-yhchi-lines) .karaoke-word:not(.karaoke-current) {
+  display: none;
+}
+
+/* a word sung in syllables appears */
+
+.karaoke-video-scrub-shuffle > video.video-scrub-shuffle {
+  outline: 2px solid magenta;
+  outline-offset: -8px;
+  object-fit: cover;
+  width: 200%;
+}
